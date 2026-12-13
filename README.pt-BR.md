@@ -15,6 +15,11 @@ Nó ROS 2 minimalista que transforma **imagens de profundidade float32 (32FC1)**
 
 <p align="center"><sub>RGB e profundidade (após conversão) de uma ZED 2i no robô de entregas Smart Camaro</sub></p>
 
+<p align="center">
+  <img src="docs/zed_on_camaro.jpg" alt="Câmera ZED 2i montada no robô de entregas autônomo Smart Camaro" width="440">
+</p>
+<p align="center"><sub>A ZED 2i a bordo do Smart Camaro — onde este nó roda</sub></p>
+
 ## Executar
 
 ```bash

@@ -15,6 +15,11 @@ A tiny ROS 2 node that turns **float32 depth images (32FC1)** — ZED cameras, G
 
 <p align="center"><sub>RGB and depth (after conversion) from a ZED 2i on the Smart Camaro delivery robot</sub></p>
 
+<p align="center">
+  <img src="docs/zed_on_camaro.jpg" alt="ZED 2i camera mounted on the Smart Camaro autonomous delivery robot" width="440">
+</p>
+<p align="center"><sub>The ZED 2i aboard the Smart Camaro — where this node runs</sub></p>
+
 ## How it works
 
 ```python
